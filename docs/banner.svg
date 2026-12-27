@@ -2,21 +2,65 @@
  <title>Pulse Clicker • Automação de cliques para Windows</title>
  <defs>
   <radialGradient id="bg" cx=".8" cy=".36" r=".73"><stop stop-color="#48218a"/><stop offset=".65" stop-color="#1b1235"/><stop offset="1" stop-color="#100e1b"/></radialGradient>
-  <linearGradient id="line"><stop stop-color="#914cfc" stop-opacity="0"/><stop offset=".43" stop-color="#be91ff"/><stop offset="1" stop-color="#61ebff"/></linearGradient>
-  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="#d4c7ff" opacity=".15"/></pattern>
+  <clipPath id="frame"><rect width="1200" height="320" rx="26"/></clipPath>
+  <radialGradient id="flare"><stop stop-color="#dcafff"/><stop offset=".46" stop-color="#9653ff"/><stop offset="1" stop-color="#5920d5" stop-opacity="0"/></radialGradient>
+  <radialGradient id="ice"><stop stop-color="#fff"/><stop offset=".23" stop-color="#60faff"/><stop offset="1" stop-color="#19baff" stop-opacity="0"/></radialGradient>
+  <linearGradient id="trail"><stop stop-color="#7c42ff" stop-opacity="0"/><stop offset="1" stop-color="#80faff"/></linearGradient>
+  <pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#e9d8ff" opacity=".23"/></pattern>
  </defs>
- <rect width="1200" height="320" rx="26" fill="url(#bg)"/>
- <rect x="615" y="12" width="561" height="300" fill="url(#grid)"/>
- <g fill="none" stroke="#b894ff" stroke-width="2">
-  <circle cx="944" cy="156" r="136" opacity=".16"/><circle cx="944" cy="156" r="104" opacity=".32"/>
-  <circle cx="944" cy="156" r="72" opacity=".48"/><circle cx="944" cy="156" r="43" opacity=".8"/>
+ <g clip-path="url(#frame)">
+ <rect width="1200" height="320" fill="url(#bg)"/>
+ <ellipse cx="829" cy="175" rx="317" ry="236" fill="url(#flare)"/>
+ <path fill="url(#dots)" d="M505 301L890 0H620ZM866 320L1200 98V320Z"/>
+ <path fill="#b484ff" opacity=".22" d="M527 320L1003 0H944ZM771 320L1200 36V5ZM569 157L825 0H786Z"/>
+ <path fill="url(#trail)" d="M430 294L743 193 711 225 504 278 693 236 589 284 751 235 678 221Z M501 217L790 147 698 183Z M490 320L742 239 715 262Z"/>
+ <path fill="#ecddff" d="M617 169L733 127 692 145ZM883 64L1002 4 924 46ZM895 228L1165 124 1028 182ZM574 311L736 256 675 282Z"/>
+ <!-- Running silhouette and swept jacket -->
+ <g fill="#0c0a21" stroke-linejoin="round">
+ <path d="M592 320Q628 276 692 248L715 203 754 173 803 165 847 197Q837 227 806 245L765 293 758 320Z"/>
+ <path d="M667 320Q736 284 829 274Q869 268 893 320Z"/>
+ <path fill="#302051" d="M756 313L812 284 851 280 829 288Z M603 320L698 264 683 280Z"/>
+ <path fill="#ff992c" d="M622 320L680 294 659 313 695 303 680 320Z"/>
+ <!-- Spiky hair, profile and visor -->
+ <path stroke="#d1a9ff" stroke-width="2" d="M750 190L746 157 718 170 724 151 696 158 712 134 678 139 705 117 673 101 715 102 691 67 739 86 725 38 761 75 773 25 790 71 816 43 812 78Q831 82 841 107L821 102 827 121 824 130 835 142 826 145 825 152 819 154 822 158 816 161Q817 175 806 172L788 166 782 183Z"/>
+ <path fill="#392768" d="M702 77L751 103 734 85 758 99 739 64 768 95 773 45 782 81 779 90 805 69 794 88 760 109Z"/>
+ <path fill="#ff982d" d="M745 119L824 105 831 114 824 132 803 137 786 120 750 125Z"/>
+ <path fill="#ffe4a1" d="M787 116L824 106 827 110 804 116 814 114 807 129Z"/>
+ <path stroke="#b78af6" stroke-width="3" fill="none" d="M783 145L789 155 804 161M769 137Q754 117 751 134L760 146"/>
+ <path fill="#eae1ff" d="M705 166L728 159 750 165 758 161 775 172 793 173 819 191 775 217 726 208Z"/>
+ <path fill="#967dd1" d="M745 177L780 190 760 206Z"/>
+ <!-- Throwing arm, segmented bracer and open hand -->
+ <path stroke="#dfbaff" stroke-width="2" d="M765 201Q775 171 811 179L893 142 910 173 827 224Q784 242 766 222"/>
+ <path d="M954 101L972 79 974 65Q977 57 981 65L982 77 993 51Q999 46 999 54L992 76 1011 54Q1019 50 1016 59L1001 81 1022 71Q1031 70 1026 77L1005 91 1021 89Q1027 92 1022 96L994 104 975 117Z"/>
+ <path fill="#43297a" d="M975 83L987 86 1001 84 987 98 974 102Z"/>
+ <path fill="#0c0a21" stroke="#eee3ff" stroke-width="2" d="M877 144L898 128 919 124 955 91 981 117 932 166 900 181Z"/>
+ <path fill="#ded8ff" d="M889 141L905 133 921 129 955 97 959 105 923 144 912 143 899 154Z M923 166L966 120 973 121 930 163Z"/>
+ <path fill="#59f5ff" d="M921 153L950 124 945 136Z"/>
+ <path fill="#ff982d" d="M864 155L875 149 890 177 881 183Z M945 99L951 93 977 119 970 125Z"/>
+ <path fill="#35245e" d="M781 212L862 175 813 213 795 220Z M730 271L789 234 761 263Z"/>
+ <path fill="#ff982d" d="M807 228L864 194 826 222 785 258Z"/>
+ <g transform="translate(722 210) rotate(-25)">
+  <rect x="-45" y="-42" width="90" height="94" rx="21" stroke="#a58cf1" stroke-width="3"/>
+  <circle r="63" fill="url(#ice)"/><circle r="31" fill="#132b52" stroke="#c9ffff" stroke-width="4"/>
+  <circle r="22" fill="#60ecff"/><circle r="14" fill="white"/>
+  <path d="M-38 0H-21M21 0H38" stroke="#151535" stroke-width="8"/>
  </g>
- <path d="M545 163H704L728 134 761 219 798 65 835 195 857 163H1180" fill="none" stroke="url(#line)" stroke-width="7" stroke-linejoin="round"/>
- <circle cx="944" cy="156" r="13" fill="#6feaff"/>
- <path d="M944 156l48 113 19-42 47-8Z" fill="white" stroke="#231145" stroke-width="6" stroke-linejoin="round"/>
- <g font-family="Segoe UI,DejaVu Sans,sans-serif">
+ </g>
+ <!-- Pulse bomb -->
+ <g transform="translate(1101 82) rotate(16)">
+  <circle r="95" fill="url(#ice)" opacity=".65"/>
+  <circle r="58" fill="none" stroke="#94f8ff" stroke-dasharray="81 9" opacity=".56"/>
+  <path d="M-27-34H27L44-12 15 39Q0 47-15 39L-44-12Z" fill="#0c0a21" stroke="#a6fbff" stroke-width="3"/>
+  <path d="M-29-26H29L24-19H-24ZM-36-8L-29-4-11 30ZM36-8L29-4 11 30Z" fill="#ff992c"/>
+  <circle r="17" fill="#193c60" stroke="#6fffff" stroke-width="4"/>
+  <path d="M0 18V0L-16-9M0 0L16-9" stroke="#86ffff" stroke-width="6"/>
+  <circle r="7" fill="white"/>
+ </g>
+ <path fill="#ffb453" d="M1032 126l28-16-18 15ZM1136 140l31 16-27-9ZM1033 36l15 10-13-4ZM896 87l22-19-12 17ZM598 188l24-12-12 10ZM889 251l47-22-25 17Z"/>
+ </g>     <g font-family="Segoe UI,DejaVu Sans,sans-serif">
   <text x="71" y="82" fill="#bfa5ff" font-size="17" font-weight="700" letter-spacing="5">WINDOWS  /  DESKTOP</text>
   <text x="64" y="180" fill="#fff" font-size="83" font-weight="700" letter-spacing="-4">Pulse <tspan fill="#bd98ff">Clicker</tspan></text>
   <text x="70" y="243" fill="#ddd5ef" font-size="25">Cliques e macros no seu ritmo.</text>
  </g>
 </svg>
+
