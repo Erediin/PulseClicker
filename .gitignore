@@ -1,0 +1,14 @@
+bin/
+obj/
+build/
+.vs/
+.vscode/
+*.user
+*.exe
+*.zip
+*.pdb
+*.tmp
+*.bak
+macros.xml
+interface.txt
+autoclicker-settings.*

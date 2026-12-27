@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>PulseClicker</AssemblyName>
+    <ApplicationIcon>PulseClicker.ico</ApplicationIcon>
+    <Product>Pulse Clicker</Product>
+    <AssemblyTitle>Pulse Clicker</AssemblyTitle>
+    <UseWPF>true</UseWPF>
+    <EnableDefaultItems>false</EnableDefaultItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="AutoClicker.cs" />
+    <Reference Include="System.Drawing" />
+  </ItemGroup>
+</Project>

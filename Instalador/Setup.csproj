@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <OutputType>WinExe</OutputType>
+    <ApplicationIcon>..\PulseClicker.ico</ApplicationIcon>
+    <Product>Pulse Clicker</Product>
+    <AssemblyTitle>Pulse Clicker - Instalação e desinstalação</AssemblyTitle>
+    <UseWindowsForms>true</UseWindowsForms>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Setup.cs" Link="Setup.cs" />
+    <ProjectReference Include="../AutoClicker.csproj" ReferenceOutputAssembly="false" />
+    <EmbeddedResource Include="../bin/$(Configuration)/net48/PulseClicker.exe" LogicalName="PulseClickerPayload.exe" />
+  </ItemGroup>
+</Project>

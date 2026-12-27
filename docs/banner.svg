@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+ <title>Pulse Clicker • Automação de cliques para Windows</title>
+ <defs>
+  <radialGradient id="bg" cx=".8" cy=".36" r=".73"><stop stop-color="#48218a"/><stop offset=".65" stop-color="#1b1235"/><stop offset="1" stop-color="#100e1b"/></radialGradient>
+  <linearGradient id="line"><stop stop-color="#914cfc" stop-opacity="0"/><stop offset=".43" stop-color="#be91ff"/><stop offset="1" stop-color="#61ebff"/></linearGradient>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.25" fill="#d4c7ff" opacity=".15"/></pattern>
+ </defs>
+ <rect width="1200" height="320" rx="26" fill="url(#bg)"/>
+ <rect x="615" y="12" width="561" height="300" fill="url(#grid)"/>
+ <g fill="none" stroke="#b894ff" stroke-width="2">
+  <circle cx="944" cy="156" r="136" opacity=".16"/><circle cx="944" cy="156" r="104" opacity=".32"/>
+  <circle cx="944" cy="156" r="72" opacity=".48"/><circle cx="944" cy="156" r="43" opacity=".8"/>
+ </g>
+ <path d="M545 163H704L728 134 761 219 798 65 835 195 857 163H1180" fill="none" stroke="url(#line)" stroke-width="7" stroke-linejoin="round"/>
+ <circle cx="944" cy="156" r="13" fill="#6feaff"/>
+ <path d="M944 156l48 113 19-42 47-8Z" fill="white" stroke="#231145" stroke-width="6" stroke-linejoin="round"/>
+ <g font-family="Segoe UI,DejaVu Sans,sans-serif">
+  <text x="71" y="82" fill="#bfa5ff" font-size="17" font-weight="700" letter-spacing="5">WINDOWS  /  DESKTOP</text>
+  <text x="64" y="180" fill="#fff" font-size="83" font-weight="700" letter-spacing="-4">Pulse <tspan fill="#bd98ff">Clicker</tspan></text>
+  <text x="70" y="243" fill="#ddd5ef" font-size="25">Cliques e macros no seu ritmo.</text>
+ </g>
+</svg>

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AutoClicker.csproj" />
+  <Project Path="Instalador/Setup.csproj" />
+</Solution>
