@@ -10,57 +10,42 @@
  </defs>
  <g clip-path="url(#frame)">
  <rect width="1200" height="320" fill="url(#bg)"/>
- <ellipse cx="829" cy="175" rx="317" ry="236" fill="url(#flare)"/>
- <path fill="url(#dots)" d="M505 301L890 0H620ZM866 320L1200 98V320Z"/>
- <path fill="#b484ff" opacity=".22" d="M527 320L1003 0H944ZM771 320L1200 36V5ZM569 157L825 0H786Z"/>
- <path fill="url(#trail)" d="M430 294L743 193 711 225 504 278 693 236 589 284 751 235 678 221Z M501 217L790 147 698 183Z M490 320L742 239 715 262Z"/>
- <path fill="#ecddff" d="M617 169L733 127 692 145ZM883 64L1002 4 924 46ZM895 228L1165 124 1028 182ZM574 311L736 256 675 282Z"/>
- <!-- Running silhouette and swept jacket -->
- <g fill="#0c0a21" stroke-linejoin="round">
- <path d="M592 320Q628 276 692 248L715 203 754 173 803 165 847 197Q837 227 806 245L765 293 758 320Z"/>
- <path d="M667 320Q736 284 829 274Q869 268 893 320Z"/>
- <path fill="#302051" d="M756 313L812 284 851 280 829 288Z M603 320L698 264 683 280Z"/>
- <path fill="#ff992c" d="M622 320L680 294 659 313 695 303 680 320Z"/>
- <!-- Spiky hair, profile and visor -->
- <path stroke="#d1a9ff" stroke-width="2" d="M750 190L746 157 718 170 724 151 696 158 712 134 678 139 705 117 673 101 715 102 691 67 739 86 725 38 761 75 773 25 790 71 816 43 812 78Q831 82 841 107L821 102 827 121 824 130 835 142 826 145 825 152 819 154 822 158 816 161Q817 175 806 172L788 166 782 183Z"/>
- <path fill="#392768" d="M702 77L751 103 734 85 758 99 739 64 768 95 773 45 782 81 779 90 805 69 794 88 760 109Z"/>
- <path fill="#ff982d" d="M745 119L824 105 831 114 824 132 803 137 786 120 750 125Z"/>
- <path fill="#ffe4a1" d="M787 116L824 106 827 110 804 116 814 114 807 129Z"/>
- <path stroke="#b78af6" stroke-width="3" fill="none" d="M783 145L789 155 804 161M769 137Q754 117 751 134L760 146"/>
- <path fill="#eae1ff" d="M705 166L728 159 750 165 758 161 775 172 793 173 819 191 775 217 726 208Z"/>
- <path fill="#967dd1" d="M745 177L780 190 760 206Z"/>
- <!-- Throwing arm, segmented bracer and open hand -->
- <path stroke="#dfbaff" stroke-width="2" d="M765 201Q775 171 811 179L893 142 910 173 827 224Q784 242 766 222"/>
- <path d="M954 101L972 79 974 65Q977 57 981 65L982 77 993 51Q999 46 999 54L992 76 1011 54Q1019 50 1016 59L1001 81 1022 71Q1031 70 1026 77L1005 91 1021 89Q1027 92 1022 96L994 104 975 117Z"/>
- <path fill="#43297a" d="M975 83L987 86 1001 84 987 98 974 102Z"/>
- <path fill="#0c0a21" stroke="#eee3ff" stroke-width="2" d="M877 144L898 128 919 124 955 91 981 117 932 166 900 181Z"/>
- <path fill="#ded8ff" d="M889 141L905 133 921 129 955 97 959 105 923 144 912 143 899 154Z M923 166L966 120 973 121 930 163Z"/>
- <path fill="#59f5ff" d="M921 153L950 124 945 136Z"/>
- <path fill="#ff982d" d="M864 155L875 149 890 177 881 183Z M945 99L951 93 977 119 970 125Z"/>
- <path fill="#35245e" d="M781 212L862 175 813 213 795 220Z M730 271L789 234 761 263Z"/>
- <path fill="#ff982d" d="M807 228L864 194 826 222 785 258Z"/>
- <g transform="translate(722 210) rotate(-25)">
-  <rect x="-45" y="-42" width="90" height="94" rx="21" stroke="#a58cf1" stroke-width="3"/>
-  <circle r="63" fill="url(#ice)"/><circle r="31" fill="#132b52" stroke="#c9ffff" stroke-width="4"/>
-  <circle r="22" fill="#60ecff"/><circle r="14" fill="white"/>
-  <path d="M-38 0H-21M21 0H38" stroke="#151535" stroke-width="8"/>
+ <ellipse cx="855" cy="178" rx="341" ry="280" fill="url(#flare)"/>
+ <circle cx="826" cy="183" r="151" fill="#e6cbff" opacity=".12"/>
+ <circle cx="826" cy="183" r="172" stroke="#e7ccff" stroke-opacity=".32" fill="none"/>
+ <path fill="url(#dots)" d="M550 320L758 85 643 320ZM901 320L1200 166V320Z"/>
+ <path fill="url(#trail)" d="M475 307L758 217 716 244ZM510 267L732 201 679 221ZM569 320L759 254 750 270Z"/>
+ <g fill="#0b091b">
+ <!-- Swept hair and visor in profile -->
+ <path d="M748 197L746 164 736 144Q726 143 715 137L731 138Q702 134 690 119Q701 122 711 118C674 120 651 95 623 93C652 95 670 64 721 72C687 55 689 29 676 9C709 37 748 22 791 75C784 57 795 48 789 24C799 51 832 60 822 92L842 102Q839 120 824 134L822 148 831 155Q829 160 819 161L816 165 821 168 814 172 816 175 812 178Q809 190 802 189L783 184 782 212Z"/>
+ <path fill="#ffa51f" d="M759 109L836 104Q832 122 815 136L796 138Q786 135 779 118L759 114Z"/>
+ <path fill="#ffe59b" d="M779 110L834 105 830 111 794 115Z"/>
+ <!-- Raised collar, shoulder and outstretched gauntlet -->
+ <path d="M566 338L626 280 633 239 651 231 668 200 694 194 685 159Q711 154 754 169L793 200Q829 189 853 209L895 185 893 176 909 171 921 157 960 146 993 115 1028 145 1008 167 998 187 947 220 932 214 921 224 914 222 857 275 843 286 836 332Z"/>
+ <path d="M989 124L1007 104 1008 83Q1013 75 1016 85L1018 96 1030 66Q1038 59 1037 70L1029 94 1050 69Q1058 66 1056 75L1038 99 1061 85Q1071 82 1066 92L1044 109 1062 105Q1070 106 1065 112L1038 126 1017 151Z"/>
+ <path d="M934 159L920 121Q950 134 962 148Z"/>
  </g>
+ <path fill="#ffa629" d="M894 187L900 184 916 217 910 221Z"/>
+ <path fill="#b994ff" d="M695 166Q734 167 782 200L733 177Z M1001 118L1024 142 1019 145Z"/>
+ <g transform="translate(699 264) rotate(-22)">
+  <circle r="65" fill="url(#ice)" opacity=".7"/>
+  <circle r="37" fill="#100e27" stroke="#91faff" stroke-width="5"/>
+  <circle r="23" fill="#6cefff"/><circle r="13" fill="white"/>
  </g>
- <!-- Pulse bomb -->
- <g transform="translate(1101 82) rotate(16)">
-  <circle r="95" fill="url(#ice)" opacity=".65"/>
-  <circle r="58" fill="none" stroke="#94f8ff" stroke-dasharray="81 9" opacity=".56"/>
-  <path d="M-27-34H27L44-12 15 39Q0 47-15 39L-44-12Z" fill="#0c0a21" stroke="#a6fbff" stroke-width="3"/>
-  <path d="M-29-26H29L24-19H-24ZM-36-8L-29-4-11 30ZM36-8L29-4 11 30Z" fill="#ff992c"/>
-  <circle r="17" fill="#193c60" stroke="#6fffff" stroke-width="4"/>
-  <path d="M0 18V0L-16-9M0 0L16-9" stroke="#86ffff" stroke-width="6"/>
-  <circle r="7" fill="white"/>
+ <g transform="translate(1121 76) rotate(16)">
+  <circle r="78" fill="url(#ice)" opacity=".5"/>
+  <circle r="49" fill="none" stroke="#94f8ff" stroke-dasharray="65 12" opacity=".72"/>
+  <path d="M-24-30H24L39-11 13 34Q0 41-13 34L-39-11Z" fill="#0b091b" stroke="#bafaff" stroke-width="2"/>
+  <circle r="16" fill="none" stroke="#6fffff" stroke-width="4"/>
+  <path d="M0 17V0L-15-9M0 0L15-9" stroke="#86ffff" stroke-width="5"/>
+  <circle r="6" fill="white"/>
  </g>
- <path fill="#ffb453" d="M1032 126l28-16-18 15ZM1136 140l31 16-27-9ZM1033 36l15 10-13-4ZM896 87l22-19-12 17ZM598 188l24-12-12 10ZM889 251l47-22-25 17Z"/>
- </g>     <g font-family="Segoe UI,DejaVu Sans,sans-serif">
+ <path fill="#ffbc56" d="M1061 36l14 7-9-1ZM1100 157l8-21-1 13ZM1162 123l19 11-15-5Z"/>
+ </g> <g font-family="Segoe UI,DejaVu Sans,sans-serif">
   <text x="71" y="82" fill="#bfa5ff" font-size="17" font-weight="700" letter-spacing="5">WINDOWS  /  DESKTOP</text>
   <text x="64" y="180" fill="#fff" font-size="83" font-weight="700" letter-spacing="-4">Pulse <tspan fill="#bd98ff">Clicker</tspan></text>
   <text x="70" y="243" fill="#ddd5ef" font-size="25">Cliques e macros no seu ritmo.</text>
  </g>
 </svg>
+
 
