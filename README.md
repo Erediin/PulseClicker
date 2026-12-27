@@ -1,4 +1,4 @@
-![Pulse Clicker — Cliques e macros no seu ritmo](docs/banner.png)
+![Pulse Clicker — Cliques e macros no seu ritmo](docs/pulse-clicker-rounded.png)
 
 <p align="center">
   <a href="https://github.com/Erediin/PulseClicker/releases/latest/download/Setup.exe"><img alt="Baixar instalador para Windows" src="https://img.shields.io/badge/Baixar_instalador-7844DC?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
